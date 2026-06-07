@@ -1,33 +1,45 @@
 <div align="center">
 
-# 📁 Document Management System
+# 📁 Comprehensive Document Management System
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/CodeIgniter_4-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter 4" />
   <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" alt="React Router" />
 </p>
 
-A modern, responsive, and efficient Document Management System built with React and Bootstrap. 
-Seamlessly organize, upload, and manage your important documents in one secure place.
+A powerful, responsive, and full-featured Document Management System. 
+Built with a React & Bootstrap frontend, powered by a robust CodeIgniter 4 RESTful API.
 
 ---
 
 </div>
 
-## ✨ Features
+## ✨ Comprehensive Features
 
-- 📄 **Document Organization**: Easily upload, view, and manage documents.
-- 🚀 **Fast & Responsive**: Built with React and Bootstrap for a blazing fast, mobile-ready experience.
-- 🔔 **Instant Notifications**: Real-time feedback using React Toastify.
-- ⚡ **Skeleton Loading**: Smooth user experience with React Loading Skeleton.
-- 🔄 **RESTful Integration**: Powered by Axios for robust API communication.
-- 🗺️ **Dynamic Routing**: Seamless navigation with React Router DOM.
+This application provides a complete ecosystem for enterprise-level document and organizational management:
 
-## 🛠️ Tech Stack
+- 📊 **Interactive Dashboard**: Gain immediate insights into document statistics, recent uploads, and system activity.
+- 🔐 **Secure Authentication & Authorization**: Robust login system with protected routes and secure API communication.
+- 📄 **Advanced Document Management**: 
+  - **Upload & Storage**: Securely upload documents.
+  - **Document Listing**: View, filter, and organize documents efficiently.
+  - **Trash/Recycle Bin**: Safely delete files with the ability to recover them from the trash.
+- 👥 **User & Role Management**: 
+  - **Users**: Add, edit, and manage system users.
+  - **Permissions**: Granular access control using dynamic permissions and roles.
+- 🏢 **Organizational Structure**: 
+  - **Departments**: Organize users and documents by specific departments.
+  - **Categories**: Tag and categorize documents for rapid retrieval.
+- 💳 **Plan & Subscription Management**: Manage different service tiers and plans directly from the system.
+- ⚙️ **System Settings**: Customize system-wide configurations and preferences.
+- 👤 **User Profiles**: Individual user profiles for personalized settings and activity tracking.
 
-- **Frontend**: React (v19)
+## 🛠️ Technology Stack
+
+### Frontend (Client-side)
+- **Core**: React (v19)
 - **Styling**: Bootstrap 5
 - **Routing**: React Router DOM
 - **HTTP Client**: Axios
@@ -35,12 +47,16 @@ Seamlessly organize, upload, and manage your important documents in one secure p
 - **Notifications**: React Toastify
 - **Loading States**: React Loading Skeleton
 
-## 🚀 Getting Started
+### Backend (Server-side / API)
+- **Framework**: CodeIgniter 4 (PHP)
+- **Architecture**: RESTful API
+- **Communication**: JSON-based request/response
 
-Follow these steps to get the project up and running locally.
+## 🚀 Getting Started (Frontend)
+
+Follow these steps to get the React frontend up and running locally.
 
 ### Prerequisites
-
 - Node.js (v14 or higher)
 - npm or yarn
 
@@ -57,17 +73,23 @@ Follow these steps to get the project up and running locally.
    npm install
    ```
 
-3. **Start the development server**
+3. **Configure Environment**
+   Create a `.env` file (or use `.env.development`) to point to your CodeIgniter 4 API:
+   ```env
+   REACT_APP_API_URL=http://localhost:8080/api
+   ```
+
+4. **Start the development server**
    ```bash
    npm start
    ```
 
-4. **Open your browser**
+5. **Open your browser**
    Navigate to `http://localhost:3000` to see the application in action.
 
 ## 📦 Build for Production
 
-To build the app for production, run:
+To build the frontend app for production, run:
 ```bash
 npm run build
 ```
